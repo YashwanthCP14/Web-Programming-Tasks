@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Feedback</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            padding: 30px;
+        }
+        .form-box {
+            max-width: 480px;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+            border: 1px solid #cccccc;
+        }
+        h2, p {
+            text-align: center;
+        }
+        label {
+            display: block;
+            margin-top: 12px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 95%;
+            padding: 8px;
+            border: 1px solid #aaaaaa;
+        }
+        .radio-group label {
+            display: inline;
+            font-weight: normal;
+            margin-right: 12px;
+        }
+        input[type="submit"],
+        input[type="reset"] {
+            margin-top: 18px;
+            padding: 10px 20px;
+            background-color: #1f4e78;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        input[type="reset"] {
+            background-color: #777777;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-box">
+        <h2>Customer Feedback Form</h2>
+        <p>We value your feedback. Help us improve our service!</p>
+
+        <form>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" placeholder="Enter your full name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="service">Service Used:</label>
+            <select id="service" required>
+                <option value="">-- Select a Service --</option>
+                <option>Food Quality</option>
+                <option>Customer Support</option>
+                <option>Home Delivery</option>
+                <option>Overall Experience</option>
+            </select>
+
+            <label>Rate Your Experience:</label>
+            <div class="radio-group">
+                <label><input type="radio" name="rating" value="Excellent" required> Excellent</label>
+                <label><input type="radio" name="rating" value="Good"> Good</label>
+                <label><input type="radio" name="rating" value="Average"> Average</label>
+                <label><input type="radio" name="rating" value="Poor"> Poor</label>
+            </div>
+
+            <label for="recommend">Would you recommend us?</label>
+            <select id="recommend" required>
+                <option value="">-- Choose an Option --</option>
+                <option>Yes</option>
+                <option>No</option>
+            </select>
+
+            <label for="comments">Additional Comments:</label>
+            <textarea id="comments" rows="4" placeholder="Write your suggestions here..."></textarea>
+
+            <input type="submit" value="Submit Feedback">
+            <input type="reset" value="Clear">
+        </form>
+    </div>
+
+</body>
+</html>
